@@ -1,0 +1,5 @@
+# YouTubeMusicPlugin – playlist
+# One YouTube URL per line. Lines starting with # are ignored.
+# Reload at runtime with: !music reload
+
+https://www.youtube.com/watch?v=dQw4w9WgXcQ
