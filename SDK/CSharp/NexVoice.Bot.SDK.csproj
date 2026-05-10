@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>NexVoice.Bot.SDK</AssemblyName>
+    <RootNamespace>NexVoice.Bot.SDK</RootNamespace>
+    <Version>1.0.0</Version>
+    <Authors>NexVoice</Authors>
+    <Description>Official NexVoice Bot SDK for C# — WebSocket gateway, REST API, slash commands, audio</Description>
+    <PackageTags>nexvoice;bot;sdk;voicechat</PackageTags>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- NAudio: for bot-side audio processing (TTS, soundboard, recording) -->
+    <PackageReference Include="NAudio"             Version="2.*" />
+    <!-- Concentus: Opus codec for voice bot audio streams -->
+    <PackageReference Include="Concentus"          Version="2.*" />
+    <!-- System.Text.Json ships with .NET 8, no extra package needed -->
+  </ItemGroup>
+</Project>

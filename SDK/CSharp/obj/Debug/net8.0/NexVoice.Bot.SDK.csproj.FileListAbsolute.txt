@@ -1,0 +1,14 @@
+C:\Users\tommo\Desktop\NexVoice\SDK\CSharp\obj\Debug\net8.0\NexVoice.Bot.SDK.csproj.AssemblyReference.cache
+C:\Users\tommo\Desktop\NexVoice\SDK\CSharp\obj\Debug\net8.0\NexVoice.Bot.SDK.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tommo\Desktop\NexVoice\SDK\CSharp\obj\Debug\net8.0\NexVoice.Bot.SDK.AssemblyInfoInputs.cache
+C:\Users\tommo\Desktop\NexVoice\SDK\CSharp\obj\Debug\net8.0\NexVoice.Bot.SDK.AssemblyInfo.cs
+C:\Users\tommo\Desktop\NexVoice\SDK\CSharp\obj\Debug\net8.0\NexVoice.Bot.SDK.csproj.CoreCompileInputs.cache
+C:\Users\tommo\Desktop\NexVoice\SDK\CSharp\bin\Debug\net8.0\NexVoice.Bot.SDK.deps.json
+C:\Users\tommo\Desktop\NexVoice\SDK\CSharp\bin\Debug\net8.0\NexVoice.Bot.SDK.dll
+C:\Users\tommo\Desktop\NexVoice\SDK\CSharp\bin\Debug\net8.0\NexVoice.Bot.SDK.pdb
+C:\Users\tommo\Desktop\NexVoice\SDK\CSharp\bin\Debug\net8.0\NexVoice.Bot.SDK.xml
+C:\Users\tommo\Desktop\NexVoice\SDK\CSharp\obj\Debug\net8.0\NexVoice.Bot.SDK.dll
+C:\Users\tommo\Desktop\NexVoice\SDK\CSharp\obj\Debug\net8.0\refint\NexVoice.Bot.SDK.dll
+C:\Users\tommo\Desktop\NexVoice\SDK\CSharp\obj\Debug\net8.0\NexVoice.Bot.SDK.xml
+C:\Users\tommo\Desktop\NexVoice\SDK\CSharp\obj\Debug\net8.0\NexVoice.Bot.SDK.pdb
+C:\Users\tommo\Desktop\NexVoice\SDK\CSharp\obj\Debug\net8.0\ref\NexVoice.Bot.SDK.dll

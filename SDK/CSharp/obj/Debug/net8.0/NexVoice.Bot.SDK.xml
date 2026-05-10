@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>NexVoice.Bot.SDK</name>
+    </assembly>
+    <members>
+        <member name="M:NexVoice.Bot.SDK.NexVoiceClient.OnMessage(System.Func{NexVoice.Bot.SDK.MessageContext,System.Threading.Tasks.Task})">
+            <summary>Subscribe to all incoming messages (simple handler).</summary>
+        </member>
+        <member name="M:NexVoice.Bot.SDK.NexVoiceClient.AddCommand(NexVoice.Bot.SDK.Commands.SlashCommand)">
+            <summary>Register a slash command.</summary>
+        </member>
+        <member name="M:NexVoice.Bot.SDK.NexVoiceClient.StartAsync(System.Threading.CancellationToken)">
+            <summary>Connect to the gateway and block until cancelled.</summary>
+        </member>
+        <member name="M:NexVoice.Bot.SDK.NexVoiceClient.ConnectAsync(System.Threading.CancellationToken)">
+            <summary>Connect but return immediately (for hosted scenarios).</summary>
+        </member>
+    </members>
+</doc>

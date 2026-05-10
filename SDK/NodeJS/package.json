@@ -1,0 +1,22 @@
+{
+  "name": "nexvoice-bot-sdk",
+  "version": "1.0.0",
+  "description": "Official NexVoice Bot SDK for Node.js",
+  "main": "src/NexVoiceClient.js",
+  "exports": {
+    ".": "./src/NexVoiceClient.js"
+  },
+  "scripts": {
+    "example:ping": "node examples/pingbot.js",
+    "lint": "eslint src/"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "eslint": "^8.0.0"
+  },
+  "keywords": ["nexvoice", "bot", "sdk", "voicechat", "discord-like"],
+  "license": "MIT",
+  "engines": { "node": ">=18.0.0" }
+}
